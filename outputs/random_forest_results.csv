@@ -1,0 +1,2 @@
+model,train_accuracy,val_accuracy,train_macro_f1,val_macro_f1
+Random Forest,1.0,0.348989898989899,1.0,0.2713132291426345

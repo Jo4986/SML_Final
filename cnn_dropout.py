@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/13FSAqVuFnTz8KskoJ2tdzdx7-PVYK-E5
 """
 
-
+# moved this code from colab to vscode because needed to use adroit cluster
 
 import torch
 import torch.nn as nn

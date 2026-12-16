@@ -7,6 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/13FSAqVuFnTz8KskoJ2tdzdx7-PVYK-E5
 """
 
+# moved this code from colab to vscode because needed to use adroit cluster
 
 
 import torch
@@ -38,7 +39,7 @@ RUN_DIAGNOSTICS = False
 SHOW_PLOTS = False
 
 
-output_dir = BASE_DIR / "baseline"
+output_dir = BASE_DIR / "outputs"
 output_dir.mkdir(exist_ok=True)
 checkpoint_path = output_dir / "resnet50_baseline.pth"
 

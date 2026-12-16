@@ -667,7 +667,7 @@ if RUN_RF or RUN_KNN:
 
                 plt.close()
 
-####GPT produced
+####GPT assisted
                 
 
 """Comparing performance reductions across facial regions"""
